@@ -1,0 +1,14 @@
+spring:
+  flyway:
+    enabled: false
+
+  kafka:
+    bootstrap-servers: localhost:9092   # overridden by @DynamicPropertySource in IT tests
+
+logging:
+  level:
+    com.swiftpay: DEBUG
+    org.springframework.kafka: ERROR
+    org.hibernate.SQL: ERROR
+    org.testcontainers: WARN
+    com.github.dockerjava: WARN
